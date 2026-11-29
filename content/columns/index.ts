@@ -28,6 +28,7 @@ import { cheonhoCarAccidentTreatment } from "./cheonho-car-accident-treatment";
 import { cheonhoElbowPainKoreanMedicineHospital } from "./cheonho-elbow-pain-korean-medicine-hospital";
 import { cheonhoKneePainKoreanMedicineHospital } from "./cheonho-knee-pain-korean-medicine-hospital";
 import { cheonhoKoreanMedicineHospital } from "./cheonho-korean-medicine-hospital";
+import { cheonhoNeckPainKoreanMedicineHospital } from "./cheonho-neck-pain-korean-medicine-hospital";
 import { cheonhoNeckShoulderPain } from "./cheonho-neck-shoulder-pain";
 import { cheonhoShoulderPainKoreanMedicineHospital } from "./cheonho-shoulder-pain-korean-medicine-hospital";
 import { dunchonBackPainKoreanMedicineHospital } from "./dunchon-back-pain-korean-medicine-hospital";
@@ -40,6 +41,7 @@ import { dunchonKneePainKoreanMedicineHospital } from "./dunchon-knee-pain-korea
 import { dunchonKoreanMedicineHospital } from "./dunchon-korean-medicine-hospital";
 import { dunchonNeckPainKoreanMedicineHospital } from "./dunchon-neck-pain-korean-medicine-hospital";
 import { dunchonPostSurgeryRehabHospital } from "./dunchon-post-surgery-rehab-hospital";
+import { dunchonShoulderPainKoreanMedicineHospital } from "./dunchon-shoulder-pain-korean-medicine-hospital";
 import { dunchonStationNursingHospital } from "./dunchon-station-nursing-hospital";
 import { dunchonTarsalTunnelSyndrome } from "./dunchon-tarsal-tunnel-syndrome";
 import { gangdongAnklePainCare } from "./gangdong-ankle-pain-care";
@@ -209,6 +211,7 @@ export const COLUMNS: ColumnArticle[] = [
   cheonhoElbowPainKoreanMedicineHospital,
   cheonhoKneePainKoreanMedicineHospital,
   cheonhoKoreanMedicineHospital,
+  cheonhoNeckPainKoreanMedicineHospital,
   cheonhoNeckShoulderPain,
   cheonhoShoulderPainKoreanMedicineHospital,
   dunchonBackPainKoreanMedicineHospital,
@@ -221,6 +224,7 @@ export const COLUMNS: ColumnArticle[] = [
   dunchonKoreanMedicineHospital,
   dunchonNeckPainKoreanMedicineHospital,
   dunchonPostSurgeryRehabHospital,
+  dunchonShoulderPainKoreanMedicineHospital,
   dunchonStationNursingHospital,
   dunchonTarsalTunnelSyndrome,
   gangdongAnklePainCare,

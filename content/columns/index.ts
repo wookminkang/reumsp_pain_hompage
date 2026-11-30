@@ -84,6 +84,7 @@ import { garakCarAccidentInpatientRehab } from "./garak-car-accident-inpatient-r
 import { garakCarAccidentInpatientRehabHospital } from "./garak-car-accident-inpatient-rehab-hospital";
 import { geoyeoCarAccidentAftereffectsTreatment } from "./geoyeo-car-accident-aftereffects-treatment";
 import { geoyeoCarAccidentTreatment } from "./geoyeo-car-accident-treatment";
+import { gildongBackPainKoreanMedicineHospital } from "./gildong-back-pain-korean-medicine-hospital";
 import { gildongCarAccidentAftereffects } from "./gildong-car-accident-aftereffects";
 import { gildongCarAccidentClinicHospital } from "./gildong-car-accident-clinic-hospital";
 import { gildongCarAccidentKoreanMedicineHospital } from "./gildong-car-accident-korean-medicine-hospital";
@@ -142,6 +143,7 @@ import { sangilCarAccidentKoreanMedicineHospital } from "./sangil-car-accident-k
 import { sangilKneePainKoreanMedicineHospital } from "./sangil-knee-pain-korean-medicine-hospital";
 import { sangilKoreanMedicineHospital } from "./sangil-korean-medicine-hospital";
 import { sangilNeckPainKoreanMedicineHospital } from "./sangil-neck-pain-korean-medicine-hospital";
+import { sangilShoulderPainKoreanMedicineHospital } from "./sangil-shoulder-pain-korean-medicine-hospital";
 import { seokchonCarAccidentAftereffectsTreatment } from "./seokchon-car-accident-aftereffects-treatment";
 import { seokchonCarAccidentTreatment } from "./seokchon-car-accident-treatment";
 import { seongdongCarAccidentAftereffectsTreatment } from "./seongdong-car-accident-aftereffects-treatment";
@@ -267,6 +269,7 @@ export const COLUMNS: ColumnArticle[] = [
   garakCarAccidentInpatientRehabHospital,
   geoyeoCarAccidentAftereffectsTreatment,
   geoyeoCarAccidentTreatment,
+  gildongBackPainKoreanMedicineHospital,
   gildongCarAccidentAftereffects,
   gildongCarAccidentClinicHospital,
   gildongCarAccidentKoreanMedicineHospital,
@@ -325,6 +328,7 @@ export const COLUMNS: ColumnArticle[] = [
   sangilKneePainKoreanMedicineHospital,
   sangilKoreanMedicineHospital,
   sangilNeckPainKoreanMedicineHospital,
+  sangilShoulderPainKoreanMedicineHospital,
   seokchonCarAccidentAftereffectsTreatment,
   seokchonCarAccidentTreatment,
   seongdongCarAccidentAftereffectsTreatment,

@@ -3,6 +3,7 @@ import Script from "next/script";
 import "./globals.css";
 import { CLINIC, SITE_URL } from "@/lib/clinic";
 import NaverAnalytics from "@/components/naver-analytics";
+import AdsConversion from "@/components/ads-conversion";
 
 const TITLE = `${CLINIC.name}, 365일 한·양방 협진 통증 치료`;
 // 네이버는 앞 80자 내외만 노출 — 엔티티(지역·종별)와 핵심 차별점(365일·입원)을 선두 배치.
@@ -83,6 +84,7 @@ export default function RootLayout({
       <body className="min-h-full bg-white">
         {children}
         <NaverAnalytics />
+        <AdsConversion />
         <Script id="smartlog-config" strategy="afterInteractive">
           {`
             var hpt_info={'_account':'UHPT-301092', '_server': 'a300'};

@@ -5,7 +5,8 @@ import type { ColumnSection } from "@/lib/columns/types";
  *
  * 사용자가 제공한 공식 문구다. **글자를 바꾸지 않는다.** 원문의 줄바꿈은 문장 중간
  * 줄넘김이라 공백으로 이어 붙였고, 문단 구분(빈 줄)만 살려 문단 3개로 나눴다.
- * 원고에서는 `sections`의 2번째(첫 답변 섹션 바로 뒤)에 이 상수를 그대로 넣는다.
+ * 원고에서는 `sections`에 이 상수를 그대로 넣는다(순서 무관).
+ * 화면에서는 app/columns/[slug]/page.tsx가 글 하단(FAQ 다음, 참고 자료 앞)에 렌더링한다.
  */
 export const painCenterIntroSection: ColumnSection = {
   id: "reum-pain-rehab-center",

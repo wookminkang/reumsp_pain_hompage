@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import { COLUMNS } from "@/content/columns";
 import { SITE_URL } from "@/lib/clinic";
 import { breadcrumbJsonLd, JsonLd } from "@/lib/schema";
+import { getHospitalType } from "@/lib/columns/hospital-type";
 import ColumnCard from "@/components/columns/column-card";
+import ColumnTabs from "@/components/columns/column-tabs";
 
 export const metadata: Metadata = {
   title: "건강 칼럼",
@@ -26,11 +28,13 @@ export default function ColumnsPage() {
       <p className="mt-2.5 text-[15.5px] leading-[1.8] text-ink/70">
         통증 치료와 재활, 보험 제도에 대해 자주 받는 질문을 정리했습니다.
       </p>
-      <div className="mt-8 flex flex-col gap-4">
-        {COLUMNS.map((column) => (
-          <ColumnCard key={column.slug} column={column} />
-        ))}
-      </div>
+      <ColumnTabs
+        items={COLUMNS.map((column) => ({
+          slug: column.slug,
+          type: getHospitalType(column),
+          card: <ColumnCard column={column} />,
+        }))}
+      />
     </>
   );
 }

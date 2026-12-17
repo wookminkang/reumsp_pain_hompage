@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import Image from "next/image";
 import { COLUMNS, getColumn } from "@/content/columns";
 import { CLINIC, SITE_URL } from "@/lib/clinic";
+import { painCenterIntroSection } from "@/lib/columns/pain-center-intro";
 import {
   articleJsonLd,
   breadcrumbJsonLd,
@@ -63,6 +64,12 @@ export default async function ColumnPage({ params }: Props) {
   const column = getColumn(slug);
   if (!column) notFound();
 
+  // 공통 안내 문구는 원고의 sections 순서와 무관하게 항상 글 하단(FAQ 다음)에 렌더링한다
+  const isIntro = (section: { id: string }) =>
+    section.id === painCenterIntroSection.id;
+  const bodySections = column.sections.filter((section) => !isIntro(section));
+  const introSections = column.sections.filter(isIntro);
+
   return (
     <article>
       <JsonLd data={articleJsonLd(column)} />
@@ -117,16 +124,22 @@ export default async function ColumnPage({ params }: Props) {
 
       <div className="mt-10 flex flex-col gap-10">
         <SummaryBox summary={column.summary} />
-        <Toc sections={column.sections} />
+        <Toc sections={bodySections} />
       </div>
 
       <div className="mt-16">
-        <ArticleRenderer sections={column.sections} />
+        <ArticleRenderer sections={bodySections} />
       </div>
 
       <div className="mt-16">
         <FaqSection faq={column.faq} />
       </div>
+
+      {introSections.length > 0 && (
+        <div className="mt-16">
+          <ArticleRenderer sections={introSections} />
+        </div>
+      )}
 
       <div className="mt-16 flex flex-col gap-10">
         {column.references && <References references={column.references} />}

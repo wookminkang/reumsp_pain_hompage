@@ -30,6 +30,7 @@ import { cheonhoKneePainKoreanMedicineHospital } from "./cheonho-knee-pain-korea
 import { cheonhoKoreanMedicineHospital } from "./cheonho-korean-medicine-hospital";
 import { cheonhoNeckPainKoreanMedicineHospital } from "./cheonho-neck-pain-korean-medicine-hospital";
 import { cheonhoNeckShoulderPain } from "./cheonho-neck-shoulder-pain";
+import { cheonhoRehabKoreanMedicineHospital } from "./cheonho-rehab-korean-medicine-hospital";
 import { cheonhoShoulderPainKoreanMedicineHospital } from "./cheonho-shoulder-pain-korean-medicine-hospital";
 import { dunchonBackPainKoreanMedicineHospital } from "./dunchon-back-pain-korean-medicine-hospital";
 import { dunchonCarAccidentAftereffectsKoreanMedicineHospital } from "./dunchon-car-accident-aftereffects-korean-medicine-hospital";
@@ -59,6 +60,7 @@ import { gangdongCarAccidentTreatmentKoreanMedicineClinic } from "./gangdong-car
 import { gangdongChemoSideEffectCare } from "./gangdong-chemo-side-effect-care";
 import { gangdongChronicPainCarAccident } from "./gangdong-chronic-pain-car-accident";
 import { gangdongFrozenShoulderTreatment } from "./gangdong-frozen-shoulder-treatment";
+import { gangdongKneeOsteoarthritisKoreanMedicineHospital } from "./gangdong-knee-osteoarthritis-korean-medicine-hospital";
 import { gangdongKneePainKoreanMedicineHospital } from "./gangdong-knee-pain-korean-medicine-hospital";
 import { gangdongKneePainTreatment } from "./gangdong-knee-pain-treatment";
 import { gangdongKoreanMedicineHospitalRecommendation } from "./gangdong-korean-medicine-hospital-recommendation";
@@ -215,6 +217,7 @@ export const COLUMNS: ColumnArticle[] = [
   cheonhoKoreanMedicineHospital,
   cheonhoNeckPainKoreanMedicineHospital,
   cheonhoNeckShoulderPain,
+  cheonhoRehabKoreanMedicineHospital,
   cheonhoShoulderPainKoreanMedicineHospital,
   dunchonBackPainKoreanMedicineHospital,
   dunchonCarAccidentAftereffectsKoreanMedicineHospital,
@@ -244,6 +247,7 @@ export const COLUMNS: ColumnArticle[] = [
   gangdongChemoSideEffectCare,
   gangdongChronicPainCarAccident,
   gangdongFrozenShoulderTreatment,
+  gangdongKneeOsteoarthritisKoreanMedicineHospital,
   gangdongKneePainKoreanMedicineHospital,
   gangdongKneePainTreatment,
   gangdongKoreanMedicineHospitalRecommendation,

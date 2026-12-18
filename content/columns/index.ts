@@ -94,6 +94,7 @@ import { gildongCarAccidentTreatmentClinicHospital } from "./gildong-car-acciden
 import { gildongKneePainKoreanMedicineHospital } from "./gildong-knee-pain-korean-medicine-hospital";
 import { gildongKoreanMedicineHospital } from "./gildong-korean-medicine-hospital";
 import { gildongNeckPainKoreanMedicineHospital } from "./gildong-neck-pain-korean-medicine-hospital";
+import { gildongRehabKoreanMedicineHospital } from "./gildong-rehab-korean-medicine-hospital";
 import { gildongShoulderPainKoreanMedicineHospital } from "./gildong-shoulder-pain-korean-medicine-hospital";
 import { godeokBackPainKoreanMedicineHospital } from "./godeok-back-pain-korean-medicine-hospital";
 import { godeokCarAccidentAftereffectsKoreanMedicineHospital } from "./godeok-car-accident-aftereffects-korean-medicine-hospital";
@@ -160,6 +161,7 @@ import { seongnaeKoreanMedicineHospital } from "./seongnae-korean-medicine-hospi
 import { seongnaeNeckPainKoreanMedicineHospital } from "./seongnae-neck-pain-korean-medicine-hospital";
 import { seongnaeNeckPainTreatment } from "./seongnae-neck-pain-treatment";
 import { seongnaeShoulderPainKoreanMedicineHospital } from "./seongnae-shoulder-pain-korean-medicine-hospital";
+import { seongnaeWristPainKoreanMedicineHospital } from "./seongnae-wrist-pain-korean-medicine-hospital";
 import { seongsimHospitalNearbyKoreanMedicine } from "./seongsim-hospital-nearby-korean-medicine";
 import { seoulPainHospitalRecommendation } from "./seoul-pain-hospital-recommendation";
 import { songpaBackPainHospital } from "./songpa-back-pain-hospital";
@@ -281,6 +283,7 @@ export const COLUMNS: ColumnArticle[] = [
   gildongKneePainKoreanMedicineHospital,
   gildongKoreanMedicineHospital,
   gildongNeckPainKoreanMedicineHospital,
+  gildongRehabKoreanMedicineHospital,
   gildongShoulderPainKoreanMedicineHospital,
   godeokBackPainKoreanMedicineHospital,
   godeokCarAccidentAftereffectsKoreanMedicineHospital,
@@ -347,6 +350,7 @@ export const COLUMNS: ColumnArticle[] = [
   seongnaeNeckPainKoreanMedicineHospital,
   seongnaeNeckPainTreatment,
   seongnaeShoulderPainKoreanMedicineHospital,
+  seongnaeWristPainKoreanMedicineHospital,
   seongsimHospitalNearbyKoreanMedicine,
   seoulPainHospitalRecommendation,
   songpaBackPainHospital,

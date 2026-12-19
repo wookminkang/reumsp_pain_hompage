@@ -6,6 +6,7 @@ import { amsaCarAccidentKoreanMedicineClinic } from "./amsa-car-accident-korean-
 import { amsaKneePainKoreanMedicineHospital } from "./amsa-knee-pain-korean-medicine-hospital";
 import { amsaKoreanMedicineHospital } from "./amsa-korean-medicine-hospital";
 import { amsaNeckPainKoreanMedicineHospital } from "./amsa-neck-pain-korean-medicine-hospital";
+import { amsaRehabKoreanMedicineHospital } from "./amsa-rehab-korean-medicine-hospital";
 import { amsaShoulderPainKoreanMedicineHospital } from "./amsa-shoulder-pain-korean-medicine-hospital";
 import { asanHospitalNearbyKoreanMedicine } from "./asan-hospital-nearby-korean-medicine";
 import { asanHospitalNearbyNursingHospital } from "./asan-hospital-nearby-nursing-hospital";
@@ -33,6 +34,7 @@ import { cheonhoNeckShoulderPain } from "./cheonho-neck-shoulder-pain";
 import { cheonhoRehabKoreanMedicineHospital } from "./cheonho-rehab-korean-medicine-hospital";
 import { cheonhoShoulderPainKoreanMedicineHospital } from "./cheonho-shoulder-pain-korean-medicine-hospital";
 import { dunchonBackPainKoreanMedicineHospital } from "./dunchon-back-pain-korean-medicine-hospital";
+import { dunchonCalfPainKoreanMedicineHospital } from "./dunchon-calf-pain-korean-medicine-hospital";
 import { dunchonCarAccidentAftereffectsKoreanMedicineHospital } from "./dunchon-car-accident-aftereffects-korean-medicine-hospital";
 import { dunchonCarAccidentAftereffectsTreatment } from "./dunchon-car-accident-aftereffects-treatment";
 import { dunchonCarAccidentInpatientCare } from "./dunchon-car-accident-inpatient-care";
@@ -195,6 +197,7 @@ export const COLUMNS: ColumnArticle[] = [
   amsaKneePainKoreanMedicineHospital,
   amsaKoreanMedicineHospital,
   amsaNeckPainKoreanMedicineHospital,
+  amsaRehabKoreanMedicineHospital,
   amsaShoulderPainKoreanMedicineHospital,
   asanHospitalNearbyKoreanMedicine,
   asanHospitalNearbyNursingHospital,
@@ -222,6 +225,7 @@ export const COLUMNS: ColumnArticle[] = [
   cheonhoRehabKoreanMedicineHospital,
   cheonhoShoulderPainKoreanMedicineHospital,
   dunchonBackPainKoreanMedicineHospital,
+  dunchonCalfPainKoreanMedicineHospital,
   dunchonCarAccidentAftereffectsKoreanMedicineHospital,
   dunchonCarAccidentAftereffectsTreatment,
   dunchonCarAccidentInpatientCare,

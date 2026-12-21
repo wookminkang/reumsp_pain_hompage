@@ -22,6 +22,7 @@ import { carAccidentInpatientMeals } from "./car-accident-inpatient-meals";
 import { carAccidentInpatientTreatmentDuration } from "./car-accident-inpatient-treatment-duration";
 import { carAccidentInpatientTreatmentMeals } from "./car-accident-inpatient-treatment-meals";
 import { carAccidentInpatientTreatmentProcess } from "./car-accident-inpatient-treatment-process";
+import { cheonhoAnklePainKoreanMedicineHospital } from "./cheonho-ankle-pain-korean-medicine-hospital";
 import { cheonhoBackPainKoreanMedicineHospital } from "./cheonho-back-pain-korean-medicine-hospital";
 import { cheonhoCarAccidentAftereffectsTreatment } from "./cheonho-car-accident-aftereffects-treatment";
 import { cheonhoCarAccidentKoreanMedicineHospital } from "./cheonho-car-accident-korean-medicine-hospital";
@@ -107,6 +108,7 @@ import { godeokHipPainKoreanMedicineHospital } from "./godeok-hip-pain-korean-me
 import { godeokKneePainKoreanMedicineHospital } from "./godeok-knee-pain-korean-medicine-hospital";
 import { godeokKoreanMedicineHospital } from "./godeok-korean-medicine-hospital";
 import { godeokNeckPainKoreanMedicineHospital } from "./godeok-neck-pain-korean-medicine-hospital";
+import { godeokRehabKoreanMedicineHospital } from "./godeok-rehab-korean-medicine-hospital";
 import { godeokShoulderPainKoreanMedicineHospital } from "./godeok-shoulder-pain-korean-medicine-hospital";
 import { gwangjinCarAccidentInpatient } from "./gwangjin-car-accident-inpatient";
 import { gwangjinCarAccidentInpatientTreatmentAvailable } from "./gwangjin-car-accident-inpatient-treatment-available";
@@ -215,6 +217,7 @@ export const COLUMNS: ColumnArticle[] = [
   carAccidentInpatientTreatmentDuration,
   carAccidentInpatientTreatmentMeals,
   carAccidentInpatientTreatmentProcess,
+  cheonhoAnklePainKoreanMedicineHospital,
   cheonhoBackPainKoreanMedicineHospital,
   cheonhoCarAccidentAftereffectsTreatment,
   cheonhoCarAccidentKoreanMedicineHospital,
@@ -300,6 +303,7 @@ export const COLUMNS: ColumnArticle[] = [
   godeokKneePainKoreanMedicineHospital,
   godeokKoreanMedicineHospital,
   godeokNeckPainKoreanMedicineHospital,
+  godeokRehabKoreanMedicineHospital,
   godeokShoulderPainKoreanMedicineHospital,
   gwangjinCarAccidentInpatient,
   gwangjinCarAccidentInpatientTreatmentAvailable,

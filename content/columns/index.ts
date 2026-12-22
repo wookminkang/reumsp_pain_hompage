@@ -3,6 +3,7 @@ import { amsaBackPainKoreanMedicineHospital } from "./amsa-back-pain-korean-medi
 import { amsaCarAccidentAftereffectsKoreanMedicineHospital } from "./amsa-car-accident-aftereffects-korean-medicine-hospital";
 import { amsaCarAccidentAftereffectsTreatmentClinic } from "./amsa-car-accident-aftereffects-treatment-clinic";
 import { amsaCarAccidentKoreanMedicineClinic } from "./amsa-car-accident-korean-medicine-clinic";
+import { amsaHipPainKoreanMedicineHospital } from "./amsa-hip-pain-korean-medicine-hospital";
 import { amsaKneePainKoreanMedicineHospital } from "./amsa-knee-pain-korean-medicine-hospital";
 import { amsaKoreanMedicineHospital } from "./amsa-korean-medicine-hospital";
 import { amsaNeckPainKoreanMedicineHospital } from "./amsa-neck-pain-korean-medicine-hospital";
@@ -75,6 +76,7 @@ import { gangdongNeckPainTreatment } from "./gangdong-neck-pain-treatment";
 import { gangdongPostSurgeryRehabHospital } from "./gangdong-post-surgery-rehab-hospital";
 import { gangdongRehabKoreanMedicineHospital } from "./gangdong-rehab-korean-medicine-hospital";
 import { gangdongShoulderPainKoreanMedicineHospital } from "./gangdong-shoulder-pain-korean-medicine-hospital";
+import { gangdongSpinalStenosisKoreanMedicineHospital } from "./gangdong-spinal-stenosis-korean-medicine-hospital";
 import { gangdongWristPainTreatment } from "./gangdong-wrist-pain-treatment";
 import { gangilBackPainKoreanMedicineHospital } from "./gangil-back-pain-korean-medicine-hospital";
 import { gangilCarAccidentAftereffectsKoreanMedicineHospital } from "./gangil-car-accident-aftereffects-korean-medicine-hospital";
@@ -198,6 +200,7 @@ export const COLUMNS: ColumnArticle[] = [
   amsaCarAccidentAftereffectsKoreanMedicineHospital,
   amsaCarAccidentAftereffectsTreatmentClinic,
   amsaCarAccidentKoreanMedicineClinic,
+  amsaHipPainKoreanMedicineHospital,
   amsaKneePainKoreanMedicineHospital,
   amsaKoreanMedicineHospital,
   amsaNeckPainKoreanMedicineHospital,
@@ -270,6 +273,7 @@ export const COLUMNS: ColumnArticle[] = [
   gangdongPostSurgeryRehabHospital,
   gangdongRehabKoreanMedicineHospital,
   gangdongShoulderPainKoreanMedicineHospital,
+  gangdongSpinalStenosisKoreanMedicineHospital,
   gangdongWristPainTreatment,
   gangilBackPainKoreanMedicineHospital,
   gangilCarAccidentAftereffectsKoreanMedicineHospital,

@@ -83,6 +83,7 @@ import { gangilBackPainKoreanMedicineHospital } from "./gangil-back-pain-korean-
 import { gangilCarAccidentAftereffectsKoreanMedicineHospital } from "./gangil-car-accident-aftereffects-korean-medicine-hospital";
 import { gangilCarAccidentAftereffectsTreatmentClinic } from "./gangil-car-accident-aftereffects-treatment-clinic";
 import { gangilCarAccidentKoreanMedicineClinic } from "./gangil-car-accident-korean-medicine-clinic";
+import { gangilElbowPainKoreanMedicineHospital } from "./gangil-elbow-pain-korean-medicine-hospital";
 import { gangilKneePainKoreanMedicineHospital } from "./gangil-knee-pain-korean-medicine-hospital";
 import { gangilKoreanMedicineHospital } from "./gangil-korean-medicine-hospital";
 import { gangilNeckPainKoreanMedicineHospital } from "./gangil-neck-pain-korean-medicine-hospital";
@@ -172,6 +173,7 @@ import { seongnaeKneePainKoreanMedicineHospital } from "./seongnae-knee-pain-kor
 import { seongnaeKoreanMedicineHospital } from "./seongnae-korean-medicine-hospital";
 import { seongnaeNeckPainKoreanMedicineHospital } from "./seongnae-neck-pain-korean-medicine-hospital";
 import { seongnaeNeckPainTreatment } from "./seongnae-neck-pain-treatment";
+import { seongnaeNeckSurgeryRehabKoreanMedicineHospital } from "./seongnae-neck-surgery-rehab-korean-medicine-hospital";
 import { seongnaeShoulderPainKoreanMedicineHospital } from "./seongnae-shoulder-pain-korean-medicine-hospital";
 import { seongnaeWristPainKoreanMedicineHospital } from "./seongnae-wrist-pain-korean-medicine-hospital";
 import { seongsimHospitalNearbyKoreanMedicine } from "./seongsim-hospital-nearby-korean-medicine";
@@ -284,6 +286,7 @@ export const COLUMNS: ColumnArticle[] = [
   gangilCarAccidentAftereffectsKoreanMedicineHospital,
   gangilCarAccidentAftereffectsTreatmentClinic,
   gangilCarAccidentKoreanMedicineClinic,
+  gangilElbowPainKoreanMedicineHospital,
   gangilKneePainKoreanMedicineHospital,
   gangilKoreanMedicineHospital,
   gangilNeckPainKoreanMedicineHospital,
@@ -373,6 +376,7 @@ export const COLUMNS: ColumnArticle[] = [
   seongnaeKoreanMedicineHospital,
   seongnaeNeckPainKoreanMedicineHospital,
   seongnaeNeckPainTreatment,
+  seongnaeNeckSurgeryRehabKoreanMedicineHospital,
   seongnaeShoulderPainKoreanMedicineHospital,
   seongnaeWristPainKoreanMedicineHospital,
   seongsimHospitalNearbyKoreanMedicine,

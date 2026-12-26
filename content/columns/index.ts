@@ -43,6 +43,7 @@ import { dunchonCarAccidentAftereffectsTreatment } from "./dunchon-car-accident-
 import { dunchonCarAccidentInpatientCare } from "./dunchon-car-accident-inpatient-care";
 import { dunchonCarAccidentInpatientTreatmentAvailable } from "./dunchon-car-accident-inpatient-treatment-available";
 import { dunchonCarAccidentTreatment } from "./dunchon-car-accident-treatment";
+import { dunchonHipSurgeryRehabKoreanMedicineHospital } from "./dunchon-hip-surgery-rehab-korean-medicine-hospital";
 import { dunchonKneePainKoreanMedicineHospital } from "./dunchon-knee-pain-korean-medicine-hospital";
 import { dunchonKoreanMedicineHospital } from "./dunchon-korean-medicine-hospital";
 import { dunchonNeckPainKoreanMedicineHospital } from "./dunchon-neck-pain-korean-medicine-hospital";
@@ -109,6 +110,7 @@ import { godeokBackPainKoreanMedicineHospital } from "./godeok-back-pain-korean-
 import { godeokCarAccidentAftereffectsKoreanMedicineHospital } from "./godeok-car-accident-aftereffects-korean-medicine-hospital";
 import { godeokCarAccidentInpatient } from "./godeok-car-accident-inpatient";
 import { godeokCarAccidentInpatientTreatmentAvailable } from "./godeok-car-accident-inpatient-treatment-available";
+import { godeokCarAccidentKoreanMedicineHospital } from "./godeok-car-accident-korean-medicine-hospital";
 import { godeokHipPainKoreanMedicineHospital } from "./godeok-hip-pain-korean-medicine-hospital";
 import { godeokKneePainKoreanMedicineHospital } from "./godeok-knee-pain-korean-medicine-hospital";
 import { godeokKoreanMedicineHospital } from "./godeok-korean-medicine-hospital";
@@ -246,6 +248,7 @@ export const COLUMNS: ColumnArticle[] = [
   dunchonCarAccidentInpatientCare,
   dunchonCarAccidentInpatientTreatmentAvailable,
   dunchonCarAccidentTreatment,
+  dunchonHipSurgeryRehabKoreanMedicineHospital,
   dunchonKneePainKoreanMedicineHospital,
   dunchonKoreanMedicineHospital,
   dunchonNeckPainKoreanMedicineHospital,
@@ -312,6 +315,7 @@ export const COLUMNS: ColumnArticle[] = [
   godeokCarAccidentAftereffectsKoreanMedicineHospital,
   godeokCarAccidentInpatient,
   godeokCarAccidentInpatientTreatmentAvailable,
+  godeokCarAccidentKoreanMedicineHospital,
   godeokHipPainKoreanMedicineHospital,
   godeokKneePainKoreanMedicineHospital,
   godeokKoreanMedicineHospital,

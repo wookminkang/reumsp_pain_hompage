@@ -5,6 +5,7 @@ import { amsaCarAccidentAftereffectsTreatmentClinic } from "./amsa-car-accident-
 import { amsaCarAccidentKoreanMedicineClinic } from "./amsa-car-accident-korean-medicine-clinic";
 import { amsaHipPainKoreanMedicineHospital } from "./amsa-hip-pain-korean-medicine-hospital";
 import { amsaKneePainKoreanMedicineHospital } from "./amsa-knee-pain-korean-medicine-hospital";
+import { amsaKneeSurgeryRehabKoreanMedicineHospital } from "./amsa-knee-surgery-rehab-korean-medicine-hospital";
 import { amsaKoreanMedicineHospital } from "./amsa-korean-medicine-hospital";
 import { amsaNeckPainKoreanMedicineHospital } from "./amsa-neck-pain-korean-medicine-hospital";
 import { amsaRehabKoreanMedicineHospital } from "./amsa-rehab-korean-medicine-hospital";
@@ -73,6 +74,7 @@ import { gangdongKoreanMedicineHospitalRecommendation } from "./gangdong-korean-
 import { gangdongLegNumbnessTreatment } from "./gangdong-leg-numbness-treatment";
 import { gangdongLumbarDisc } from "./gangdong-lumbar-disc";
 import { gangdongMuscleSpasmTreatment } from "./gangdong-muscle-spasm-treatment";
+import { gangdongNeckDiscKoreanMedicineHospital } from "./gangdong-neck-disc-korean-medicine-hospital";
 import { gangdongNeckPainKoreanMedicineHospital } from "./gangdong-neck-pain-korean-medicine-hospital";
 import { gangdongNeckPainTreatment } from "./gangdong-neck-pain-treatment";
 import { gangdongPostSurgeryRehabHospital } from "./gangdong-post-surgery-rehab-hospital";
@@ -210,6 +212,7 @@ export const COLUMNS: ColumnArticle[] = [
   amsaCarAccidentKoreanMedicineClinic,
   amsaHipPainKoreanMedicineHospital,
   amsaKneePainKoreanMedicineHospital,
+  amsaKneeSurgeryRehabKoreanMedicineHospital,
   amsaKoreanMedicineHospital,
   amsaNeckPainKoreanMedicineHospital,
   amsaRehabKoreanMedicineHospital,
@@ -278,6 +281,7 @@ export const COLUMNS: ColumnArticle[] = [
   gangdongLegNumbnessTreatment,
   gangdongLumbarDisc,
   gangdongMuscleSpasmTreatment,
+  gangdongNeckDiscKoreanMedicineHospital,
   gangdongNeckPainKoreanMedicineHospital,
   gangdongNeckPainTreatment,
   gangdongPostSurgeryRehabHospital,

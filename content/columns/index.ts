@@ -102,6 +102,7 @@ import { gildongCarAccidentAftereffectsKoreanMedicineHospital } from "./gildong-
 import { gildongCarAccidentClinicHospital } from "./gildong-car-accident-clinic-hospital";
 import { gildongCarAccidentKoreanMedicineHospital } from "./gildong-car-accident-korean-medicine-hospital";
 import { gildongCarAccidentTreatmentClinicHospital } from "./gildong-car-accident-treatment-clinic-hospital";
+import { gildongHeelPainKoreanMedicineHospital } from "./gildong-heel-pain-korean-medicine-hospital";
 import { gildongKneePainKoreanMedicineHospital } from "./gildong-knee-pain-korean-medicine-hospital";
 import { gildongKoreanMedicineHospital } from "./gildong-korean-medicine-hospital";
 import { gildongNeckPainKoreanMedicineHospital } from "./gildong-neck-pain-korean-medicine-hospital";
@@ -147,6 +148,7 @@ import { myeongilKoreanMedicineHospital } from "./myeongil-korean-medicine-hospi
 import { myeongilNeckPainKoreanMedicineHospital } from "./myeongil-neck-pain-korean-medicine-hospital";
 import { myeongilRehabKoreanMedicineHospital } from "./myeongil-rehab-korean-medicine-hospital";
 import { myeongilShoulderPainKoreanMedicineHospital } from "./myeongil-shoulder-pain-korean-medicine-hospital";
+import { myeongilSpineSurgeryRehabKoreanMedicineHospital } from "./myeongil-spine-surgery-rehab-korean-medicine-hospital";
 import { neckStiffnessHandNumbness } from "./neck-stiffness-hand-numbness";
 import { ogeumCarAccidentAftereffectsTreatmentClinic } from "./ogeum-car-accident-aftereffects-treatment-clinic";
 import { ogeumCarAccidentKoreanMedicineClinic } from "./ogeum-car-accident-korean-medicine-clinic";
@@ -309,6 +311,7 @@ export const COLUMNS: ColumnArticle[] = [
   gildongCarAccidentClinicHospital,
   gildongCarAccidentKoreanMedicineHospital,
   gildongCarAccidentTreatmentClinicHospital,
+  gildongHeelPainKoreanMedicineHospital,
   gildongKneePainKoreanMedicineHospital,
   gildongKoreanMedicineHospital,
   gildongNeckPainKoreanMedicineHospital,
@@ -354,6 +357,7 @@ export const COLUMNS: ColumnArticle[] = [
   myeongilNeckPainKoreanMedicineHospital,
   myeongilRehabKoreanMedicineHospital,
   myeongilShoulderPainKoreanMedicineHospital,
+  myeongilSpineSurgeryRehabKoreanMedicineHospital,
   neckStiffnessHandNumbness,
   ogeumCarAccidentAftereffectsTreatmentClinic,
   ogeumCarAccidentKoreanMedicineClinic,

@@ -26,6 +26,7 @@ import { carAccidentInpatientTreatmentMeals } from "./car-accident-inpatient-tre
 import { carAccidentInpatientTreatmentProcess } from "./car-accident-inpatient-treatment-process";
 import { cheonhoAnklePainKoreanMedicineHospital } from "./cheonho-ankle-pain-korean-medicine-hospital";
 import { cheonhoBackPainKoreanMedicineHospital } from "./cheonho-back-pain-korean-medicine-hospital";
+import { cheonhoCarAccidentAftereffectsKoreanMedicineHospital } from "./cheonho-car-accident-aftereffects-korean-medicine-hospital";
 import { cheonhoCarAccidentAftereffectsTreatment } from "./cheonho-car-accident-aftereffects-treatment";
 import { cheonhoCarAccidentKoreanMedicineHospital } from "./cheonho-car-accident-korean-medicine-hospital";
 import { cheonhoCarAccidentTreatment } from "./cheonho-car-accident-treatment";
@@ -116,6 +117,7 @@ import { godeokCarAccidentInpatientTreatmentAvailable } from "./godeok-car-accid
 import { godeokCarAccidentKoreanMedicineHospital } from "./godeok-car-accident-korean-medicine-hospital";
 import { godeokHipPainKoreanMedicineHospital } from "./godeok-hip-pain-korean-medicine-hospital";
 import { godeokKneePainKoreanMedicineHospital } from "./godeok-knee-pain-korean-medicine-hospital";
+import { godeokKneeSurgeryRehabKoreanMedicineHospital } from "./godeok-knee-surgery-rehab-korean-medicine-hospital";
 import { godeokKoreanMedicineHospital } from "./godeok-korean-medicine-hospital";
 import { godeokNeckPainKoreanMedicineHospital } from "./godeok-neck-pain-korean-medicine-hospital";
 import { godeokRehabKoreanMedicineHospital } from "./godeok-rehab-korean-medicine-hospital";
@@ -235,6 +237,7 @@ export const COLUMNS: ColumnArticle[] = [
   carAccidentInpatientTreatmentProcess,
   cheonhoAnklePainKoreanMedicineHospital,
   cheonhoBackPainKoreanMedicineHospital,
+  cheonhoCarAccidentAftereffectsKoreanMedicineHospital,
   cheonhoCarAccidentAftereffectsTreatment,
   cheonhoCarAccidentKoreanMedicineHospital,
   cheonhoCarAccidentTreatment,
@@ -325,6 +328,7 @@ export const COLUMNS: ColumnArticle[] = [
   godeokCarAccidentKoreanMedicineHospital,
   godeokHipPainKoreanMedicineHospital,
   godeokKneePainKoreanMedicineHospital,
+  godeokKneeSurgeryRehabKoreanMedicineHospital,
   godeokKoreanMedicineHospital,
   godeokNeckPainKoreanMedicineHospital,
   godeokRehabKoreanMedicineHospital,

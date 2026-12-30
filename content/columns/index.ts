@@ -75,6 +75,7 @@ import { gangdongKoreanMedicineHospitalRecommendation } from "./gangdong-korean-
 import { gangdongLegNumbnessTreatment } from "./gangdong-leg-numbness-treatment";
 import { gangdongLumbarDisc } from "./gangdong-lumbar-disc";
 import { gangdongMuscleSpasmTreatment } from "./gangdong-muscle-spasm-treatment";
+import { gangdongMusculoskeletalPainKoreanMedicineHospital } from "./gangdong-musculoskeletal-pain-korean-medicine-hospital";
 import { gangdongNeckDiscKoreanMedicineHospital } from "./gangdong-neck-disc-korean-medicine-hospital";
 import { gangdongNeckPainKoreanMedicineHospital } from "./gangdong-neck-pain-korean-medicine-hospital";
 import { gangdongNeckPainTreatment } from "./gangdong-neck-pain-treatment";
@@ -159,6 +160,7 @@ import { pungnapCarAccidentAftereffectsTreatment } from "./pungnap-car-accident-
 import { pungnapCarAccidentTreatment } from "./pungnap-car-accident-treatment";
 import { radiationTherapyRecovery } from "./radiation-therapy-recovery";
 import { samsungHospitalNearbyNursingHospital } from "./samsung-hospital-nearby-nursing-hospital";
+import { sangilAnkleSurgeryRehabKoreanMedicineHospital } from "./sangil-ankle-surgery-rehab-korean-medicine-hospital";
 import { sangilBackPainKoreanMedicineHospital } from "./sangil-back-pain-korean-medicine-hospital";
 import { sangilCarAccidentInpatientRehab } from "./sangil-car-accident-inpatient-rehab";
 import { sangilCarAccidentInpatientRehabHospital } from "./sangil-car-accident-inpatient-rehab-hospital";
@@ -286,6 +288,7 @@ export const COLUMNS: ColumnArticle[] = [
   gangdongLegNumbnessTreatment,
   gangdongLumbarDisc,
   gangdongMuscleSpasmTreatment,
+  gangdongMusculoskeletalPainKoreanMedicineHospital,
   gangdongNeckDiscKoreanMedicineHospital,
   gangdongNeckPainKoreanMedicineHospital,
   gangdongNeckPainTreatment,
@@ -370,6 +373,7 @@ export const COLUMNS: ColumnArticle[] = [
   pungnapCarAccidentTreatment,
   radiationTherapyRecovery,
   samsungHospitalNearbyNursingHospital,
+  sangilAnkleSurgeryRehabKoreanMedicineHospital,
   sangilBackPainKoreanMedicineHospital,
   sangilCarAccidentInpatientRehab,
   sangilCarAccidentInpatientRehabHospital,

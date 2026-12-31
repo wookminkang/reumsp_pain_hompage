@@ -94,6 +94,7 @@ import { gangilKoreanMedicineHospital } from "./gangil-korean-medicine-hospital"
 import { gangilNeckPainKoreanMedicineHospital } from "./gangil-neck-pain-korean-medicine-hospital";
 import { gangilRehabKoreanMedicineHospital } from "./gangil-rehab-korean-medicine-hospital";
 import { gangilShoulderPainKoreanMedicineHospital } from "./gangil-shoulder-pain-korean-medicine-hospital";
+import { gangilWristSurgeryRehabKoreanMedicineHospital } from "./gangil-wrist-surgery-rehab-korean-medicine-hospital";
 import { garakCarAccidentInpatientRehab } from "./garak-car-accident-inpatient-rehab";
 import { garakCarAccidentInpatientRehabHospital } from "./garak-car-accident-inpatient-rehab-hospital";
 import { geoyeoCarAccidentAftereffectsTreatment } from "./geoyeo-car-accident-aftereffects-treatment";
@@ -142,6 +143,7 @@ import { macheonCarAccidentKoreanMedicineClinic } from "./macheon-car-accident-k
 import { munjeongCarAccidentAftereffectsTreatmentClinic } from "./munjeong-car-accident-aftereffects-treatment-clinic";
 import { munjeongCarAccidentKoreanMedicineClinic } from "./munjeong-car-accident-korean-medicine-clinic";
 import { myeongilBackPainKoreanMedicineHospital } from "./myeongil-back-pain-korean-medicine-hospital";
+import { myeongilCarAccidentAftereffectsKoreanMedicineHospital } from "./myeongil-car-accident-aftereffects-korean-medicine-hospital";
 import { myeongilCarAccidentAftereffectsTreatment } from "./myeongil-car-accident-aftereffects-treatment";
 import { myeongilCarAccidentKoreanMedicineHospital } from "./myeongil-car-accident-korean-medicine-hospital";
 import { myeongilCarAccidentTreatment } from "./myeongil-car-accident-treatment";
@@ -307,6 +309,7 @@ export const COLUMNS: ColumnArticle[] = [
   gangilNeckPainKoreanMedicineHospital,
   gangilRehabKoreanMedicineHospital,
   gangilShoulderPainKoreanMedicineHospital,
+  gangilWristSurgeryRehabKoreanMedicineHospital,
   garakCarAccidentInpatientRehab,
   garakCarAccidentInpatientRehabHospital,
   geoyeoCarAccidentAftereffectsTreatment,
@@ -355,6 +358,7 @@ export const COLUMNS: ColumnArticle[] = [
   munjeongCarAccidentAftereffectsTreatmentClinic,
   munjeongCarAccidentKoreanMedicineClinic,
   myeongilBackPainKoreanMedicineHospital,
+  myeongilCarAccidentAftereffectsKoreanMedicineHospital,
   myeongilCarAccidentAftereffectsTreatment,
   myeongilCarAccidentKoreanMedicineHospital,
   myeongilCarAccidentTreatment,
